@@ -104,6 +104,14 @@ export const readingSections: ReadingSection[] = [
     title: "Research Papers",
     items: [
       {
+        href: "https://arxiv.org/abs/1901.04085",
+        title: "Passage Re-ranking with BERT",
+      },
+      {
+        href: "https://aclanthology.org/D19-1410.pdf",
+        title: "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+      },
+      {
         href: "https://arxiv.org/abs/2402.03216",
         title:
           "M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
